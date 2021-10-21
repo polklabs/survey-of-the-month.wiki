@@ -9,7 +9,7 @@
 * Grammar Logic
   * [Keys](https://github.com/polklabs/survey-of-the-month/wiki/Keys)
   * [Modifications](https://github.com/polklabs/survey-of-the-month/wiki/Modifications)
-  * [Variables]
+  * [Variables](https://github.com/polklabs/survey-of-the-month/wiki/Variables)
   * [Inline Choices]
 
 * [Question Grammar]
