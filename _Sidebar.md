@@ -1,4 +1,4 @@
-* [Home] (https://github.com/polklabs/survey-of-the-month/wiki)
+* [Home](https://github.com/polklabs/survey-of-the-month/wiki)
 
 * Website
   * [Questions]
