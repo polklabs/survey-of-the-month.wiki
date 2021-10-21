@@ -1,0 +1,1 @@
+When a key `#value#` is parsed mods can also be included, such as capitalization and adding a s to words.
