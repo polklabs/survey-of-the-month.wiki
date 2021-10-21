@@ -1,1 +1,1 @@
-[Website](https://survey.polklabs.com/home)
+ \- [Website](https://survey.polklabs.com/home) - [Issues](https://github.com/polklabs/survey-of-the-month/issues) - [Grammar](https://survey.polklabs.com/grammar) - [Polklabs](https://www.polklabs.com/home)
