@@ -10,6 +10,6 @@
   * [Keys](https://github.com/polklabs/survey-of-the-month/wiki/Keys)
   * [Modifications](https://github.com/polklabs/survey-of-the-month/wiki/Modifications)
   * [Variables](https://github.com/polklabs/survey-of-the-month/wiki/Variables)
-  * [Inline Choices]
+  * [Inline Choices](https://github.com/polklabs/survey-of-the-month/wiki/Inline-Choices)
 
 * [Question Grammar]
