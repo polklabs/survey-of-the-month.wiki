@@ -8,7 +8,7 @@
 
 * Grammar Logic
   * [Keys]
-  * [Modifications]
+  * [Modifications](https://github.com/polklabs/survey-of-the-month/wiki/Modifications)
   * [Variables]
   * [Inline Choices]
 
