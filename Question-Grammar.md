@@ -25,7 +25,7 @@ In the grammar there are certain reserved variable names that server different p
 
 4. `other`
 
-   This `true` or `false` value tells the generator if the multiple choice question should allow the user to enter and `other: ___` text value.
+   Only used on multiple choice questions, this `true` or `false` value tells the generator if the multiple choice question should allow the user to enter and `other: ___` text value.
 
 5. `tag`
 
