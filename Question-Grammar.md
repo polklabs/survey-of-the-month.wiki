@@ -2,6 +2,10 @@ Questions rely on two main components, the question and the possible answers (ch
 
 The main question text is determined by the string interpolation result (Tracery) and the properties of the question are determined by variables that are saved while generating that question.
 
+You can find a fancy version of the grammar with highlighting [here](https://survey.polklabs.com/grammar)
+
+***
+
 In the grammar there are certain reserved variable names that server different purposes.
 1. `type`
     
