@@ -17,7 +17,7 @@ In the grammar there are certain reserved variable names that server different p
 
 2. `key`
 
-    Tells the generator which string list to use for the answer choices. For `[key:animal]` will return choices of `cat`, `dog`, `moose`. This value is the similar to grammar keys #animal# without the #. You can also have a list of keys separated by commas `[key:animal,person,actor,bird]`, the generator will pick a random option but allow the user to choose between the values in the list.
+    Tells the generator which string list to use for the answer choices. For `[key:animal]` will return choices of `cat`, `dog`, `moose`. This value is the similar to grammar keys #animal# without the #. You can also have a list of keys separated by commas `[key:animal,person,actor,bird]`, the generator will pick a random option but allow the user to choose between the values in the list. Currently this does not support [mods](https://github.com/polklabs/survey-of-the-month/wiki/Modifications) but all answers are passed through the `capitalize` mod before storing.
 
 3. `count`
 
@@ -25,7 +25,7 @@ In the grammar there are certain reserved variable names that server different p
 
 4. `other`
 
-   This tells the generator if the multiple choice question should allow the user to enter and `other: ___` text value.
+   This `true` or `false` value tells the generator if the multiple choice question should allow the user to enter and `other: ___` text value.
 
 5. `tag`
 
