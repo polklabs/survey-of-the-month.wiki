@@ -12,4 +12,4 @@
   * [Variables](https://github.com/polklabs/survey-of-the-month/wiki/Variables)
   * [Inline Choices](https://github.com/polklabs/survey-of-the-month/wiki/Inline-Choices)
 
-* [Question Grammar]
+* [Question Grammar](https://github.com/polklabs/survey-of-the-month/wiki/Question-Grammar)
