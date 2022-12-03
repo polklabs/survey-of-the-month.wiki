@@ -9,6 +9,7 @@ Examples:
 | Mod        | From        | To                | Description                                     |
 | ---------- | ----------- | ----------------- | ------------------------------------------      |
 | capitalize | `andrew`    | `Andrew`          | Capitalizes the first letter of the string      |
+| cap        | `word`      | `WORD`            | Makes text all capitals                         |
 | a          | `orange`    | `an orange`       | Adds an `a`/`an` at the beginning of the string |
 | ed         | `happen`    | `happened`        | Adds an `ed`/`d` to the string                  |
 | ing        | `forget`    | `forgetting`      | Adds an `ing` to the string. Hit or miss when doubling the final consonant |
@@ -24,3 +25,4 @@ Examples:
 | html_sub   | `test`      | <sub>`test`</sub> | Wraps text in \<sub> <sub>subscript</sub> tag   |
 | html_sup   | `test`      | <sup>`test`</sup> | Wraps text in \<sup> <sup>superscript</sup> tag |
 | html_u     | `test`      | <u>`test`</u>     | Wraps text in \<u> <u>underline</u> tag         |
+| html_h     | `test`      |                   | Wraps text in \<h2> header tag                  |   
